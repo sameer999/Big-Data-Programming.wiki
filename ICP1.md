@@ -1,6 +1,10 @@
-# ICP1
 
 ## Siva Sameer Krishna. Yarlagadda-33
+
+github link: https://github.com/sameer999/Big-Data-Programming/tree/master/Icp1
+
+video link: https://drive.google.com/open?id=1L5LB2kxATqss7IM4sCI2cH9vbQbtMe0d
+
 
 Cloudera and Oracle Virtual box are installed.
 
@@ -11,7 +15,7 @@ Cloudera and Oracle Virtual box are installed.
 
 Loading the shakespeare in the hadoop hdfs and appending the word_list to shakespeare file.
 
-**Original shakespeare:**
+**Original file - shakespeare:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Icp1/original%20file%20ending.png)
 
@@ -19,11 +23,11 @@ Loading the shakespeare in the hadoop hdfs and appending the word_list to shakes
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Icp1/commands.png)
 
-**Appended file:**
+**Appended file - shakespeare:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Icp1/appended%20file.png)
 
-**Appended file ending:**
+**Appended file - shakespeare ending:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Icp1/appended%20file%20ending.png)
 
