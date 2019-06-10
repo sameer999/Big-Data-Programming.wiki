@@ -14,7 +14,7 @@ Input file is moved from desktop to hadoop file system to perform map reduce tas
 
 Map task break down the given input into words and convert them into key-value pairs.
 
-Output of the Map task serves as output for the Reduce task.
+Output of the Map task serves as input for the Reduce task.
 
 Reduce task combines the similar words and increment their count and finally displays the result containing words and their frequencies.
 
@@ -45,7 +45,7 @@ Filters the given input numbers into even and odds and convert them into key val
 
 **Reduce.java:**
 
-Takes the key value pairs from the map task and aggregates them based on similarity(even or odd) and maintains their count.
+Takes the key value pairs from the map task and aggregates them based on type of similarity (even or odd) and maintains their count.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP2/Documentation/even_odd_reduce.png)
 
