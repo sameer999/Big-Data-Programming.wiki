@@ -15,7 +15,7 @@ Cloudera and Oracle Virtual box are installed.
 
 Loading the shakespeare in the hadoop hdfs and appending the word_list to shakespeare file.
 
-**Original file - shakespeare:**
+**Original file - shakespeare ending:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Icp1/original%20file%20ending.png)
 
