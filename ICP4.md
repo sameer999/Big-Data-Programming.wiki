@@ -6,7 +6,7 @@
 
 **Video link: https://drive.google.com/drive/folders/1HV7F0VCgyObiOjItoSopD-pHCg36Mhvw?usp=sharing**
 
-## Queries on Petrol data:
+## Hive Queries on Petrol data:
 
 1. Creating a table petrol and loading dataset into created table petrol.
 
@@ -32,7 +32,7 @@
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP4/Documentation/5.%20Vol_in-%20Vol_out.png)
 
-## Queries on Olympics data
+## Hive Queries on Olympics data
 
 1. Creating a table Olympics and loading dataset into table created.
 
@@ -66,7 +66,7 @@
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP4/Documentation/11_2.%20shooting%20medals%20year%20wise%202.png)
 
-## Bonus - Inner join Queries
+## Bonus - Hive Inner join Queries
 
 1. Creating a new table and inserting the data from petrol
 
