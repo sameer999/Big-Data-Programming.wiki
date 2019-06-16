@@ -12,7 +12,7 @@
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP4/Documentation/1.%20create%20table%20and%20loading%20dataset%20into%20table%20petrol.png) 
 
-2. Total volume of Petrol sold by each and each distributor
+2. Total volume of Petrol sold by each distributor
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP4/Documentation/2.%20distributor%20%26%20volume.png)
 
