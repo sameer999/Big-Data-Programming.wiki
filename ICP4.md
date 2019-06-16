@@ -2,9 +2,9 @@
 
 # Class id: 35
 
-**Github link: **
+**Github link: https://github.com/sameer999/Big-Data-Programming/tree/master/ICP4**
 
-**Video link: ** 
+**Video link: https://drive.google.com/drive/folders/1HV7F0VCgyObiOjItoSopD-pHCg36Mhvw?usp=sharing ** 
 
 ## Queries on Petrol data:
 
