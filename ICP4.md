@@ -84,7 +84,7 @@ select distinct t1.distributer_id,t1.distributer_name,t1.amt_in,t1.amt_out,t2.vo
 
 4. inner join query 2
 
-select distinct t1.distributer_id,t1.distributer_name,t1.amt_in,t1.amt_out,t2.vol_in,t2.vol_out,t2.year FROM new_petrol t1 JOIN new_petrol t2 ON(t1.distributer_name="reliance");
+select distinct t1.distributer_id,t1.distributer_name,t1.amt_in,t1.amt_out,t2.vol_in,t2.vol_out,t2.year FROM new_table t1 JOIN new_petrol t2 ON(t1.distributer_name="reliance");
 
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP4/Documentation/12_4.%20inner_join_2_bonus.png)
