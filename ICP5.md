@@ -90,11 +90,11 @@ Once it is exported to mysql, Display the stocks table.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP5/Documentation/part%203/e.%20stocks%20table%20in%20mysql%20after%20export.JPG)
 
-Computing statistics on table stocks
+Calculating the statistics on table stocks
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP5/Documentation/part%203/f.%20statistics.JPG)
 
-Computing the word count
+Finding the word count
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP5/Documentation/part%203/g.%20word%20count.JPG)
 
@@ -110,7 +110,7 @@ retrieving stocks whose opening and closing prices are less than 2.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP5/Documentation/part%203/l.%20difference%20open%20and%20close%20less%20than%202.JPG)
 
-Top most quantity of stocks limit by 10
+Displaying the stocks which are in huge quantity, limit by 10
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/ICP5/Documentation/part%203/m.%20top%2010%20stocks%20quantity.JPG)
 
