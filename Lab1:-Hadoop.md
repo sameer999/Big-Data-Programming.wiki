@@ -4,6 +4,10 @@
 
 ### 1. Find Common friends on Facebook using Map Reduce Algorithm.
 
+**Implementation:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/1/IMG_20190626_024018.jpg)
+
 **Input:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/1/input%20file.JPG)
@@ -76,7 +80,7 @@ Generates key value pairs with symbol as key and frequency as value.
 
 **Reduce class:**
 
-Takes key value pairs into consideration, output the only the maximum value for that specific key.
+Takes key value pairs into consideration, output the only maximum value for each key.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/2/reduce%20class.JPG)
 
@@ -152,7 +156,7 @@ Displaying the top voted restaurants with Excellent and Good rating, restricted 
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/3/f.%20excellent%205%20and%20good%202_2.JPG)
 
-**Query 5: Array-size function **
+**Query 5: Array-size function**
 
 Displaying the item count of cuisines along with restaurant name for the first 10 records.
 
@@ -164,7 +168,7 @@ Retrieving the restaurants which serves Mexican cuisine.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/3/h.%20mexican%20cuisines.JPG)
 
-**Query 7: Word count **
+**Query 7: Word count**
 
 Cuisines array is split into each item and word count is calculated, output is displayed in descending order.
 
@@ -252,7 +256,7 @@ Displaying the Restaurants with Excellent rating and which offers Indian dishes.
 
 ### Nested queries:
 
-**Query 6:  **
+**Query 6:**
 
 Retrieving restaurants which offers Juicy and healthy cuisines.
 
@@ -269,7 +273,7 @@ Displaying the restaurants whose rating is Good and average cost ranges from 100
 Finding the restaurants which offers Pizza and their vote count ranges from 7 to 9.
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/4/k.%20pizza%20and%20least%20votes.JPG)
 
-**Query 9:  **
+**Query 9:**
 
 Finding the restaurants located in Orlando, serves American cuisine and rating should be excellent.
 
