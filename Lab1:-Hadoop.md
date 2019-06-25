@@ -54,6 +54,10 @@ Once exported successfully, FbFriends.jar file is executed by specifying the cla
 
 ### 2. Finding the Maximum Count of elements or symbols present in multiple documents using Map Reduce algorithm.
 
+**Implementation:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-1/Documentation/2/IMG_20190626_025843.jpg)
+
 **Input:**
 
 Generally input consists of various documents. We have taken only 2 files input1.txt and input2.txt. 
