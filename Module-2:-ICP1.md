@@ -49,7 +49,7 @@ It can be done in 2 ways.
 
 1. Using buffers, values for each key are placed in buffers for sorting, but it is applicable only for small data since its not scalable.
 
-2. Using the composite keys which works fine with huge amount of data.
+2. Using the composite keys, best way to deal with huge amount of data.
 
 **Input:**
 
@@ -87,7 +87,7 @@ Hashmap is used with key as char and value as charcount.
 
 Iterating over the string, whenever a new char is encountered it is added as a key with value 1 and when existing char is encountered its value is incremented.
 
-Chars and their corresponding count is displayed as output.
+Hashmap containing Chars and their corresponding count is displayed as output.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP1/Documentation/char_count_bonus.JPG)
 
