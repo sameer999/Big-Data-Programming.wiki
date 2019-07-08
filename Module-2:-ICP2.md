@@ -82,7 +82,7 @@ Once the farthest node is visited, algorithm backtracks to least depth possible 
 
 **Output:**
 
-Output is in the form of nested lists, where inner list corresponds to nodes at same level.
+Output is in the form of nested lists, where inner list corresponds to nodes visited at each level.
 
 a. Bfs starting from node 1 
 
