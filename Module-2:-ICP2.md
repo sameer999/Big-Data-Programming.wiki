@@ -10,7 +10,7 @@ sortByKey() sorts the data based on keys.
 
 The given input containing numbers are mapped with number as key and its count as value.
 
-key value pairs are sorted w.r.t key and keys are displayed.
+key value pairs are sorted w.r.t key and sorted keys are finally displayed as output.
 
 **Program:**
 
