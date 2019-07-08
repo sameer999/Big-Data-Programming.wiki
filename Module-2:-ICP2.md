@@ -68,7 +68,7 @@ Similar to BFS, visited nodes are marked and are ignored which makes the algorit
 
 Once the farthest node is visited, algorithm backtracks to least depth possible and again traverses the nodes along maximum depth.
 
-Program:
+**Program:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP2/Documentation/dfs%20pgm.JPG)
 
