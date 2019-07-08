@@ -50,6 +50,10 @@ Eg: A, (B,C,D) ==> A-->B, A-->C, A-->D
 
 There exists directed edges between (A,B), (A,C)and (A,D).
 
+**Algorithm:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP2/Documentation/IMG_20190708_093425.jpg)
+
 **Program:**
 
 BFS starting from root node or any given node traverses the graph by visiting the nodes at same depth level before going to next lower level.
@@ -68,11 +72,17 @@ Similar to BFS, visited nodes are marked and are ignored which makes the algorit
 
 Once the farthest node is visited, algorithm backtracks to least depth possible and again traverses the nodes along maximum depth.
 
+**Algorithm:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP2/Documentation/IMG_20190708_094608.jpg)
+
 **Program:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP2/Documentation/dfs%20pgm.JPG)
 
 **Output:**
+
+Output is in the form of nested lists, where inner list corresponds to nodes at same level.
 
 a. Bfs starting from node 1 
 
