@@ -62,7 +62,7 @@ Since a graph may have cycles, visited vertices are marked and they are ignored 
 
 Input is in same manner as given in BFS program.
 
-DFS traverses the graph starting from root node or any random node given by visiting farthest vertices before visiting nodes at same depth level.
+DFS traverses the graph starting from root node or any random node given by visiting farthest vertices possible, before visiting nodes at same depth level.
 
 Similar to BFS, visited nodes are marked and are ignored which makes the algorithm terminate at some pint.
 
@@ -78,7 +78,7 @@ a. Bfs starting from node 1
 
 b. Bfs starting from node 5
 
-c. Dfs starting from node 2
+c. Dfs starting from node 1
 
 d. Dfs starting from node 6
 
