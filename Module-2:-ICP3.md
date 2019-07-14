@@ -64,6 +64,10 @@ No duplicate records are present.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/7.%20duplicate%20records%20output.JPG)
 
+** GroupBy output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/8.%20group%20by%20treatment%20output.JPG)
+
 **Max age output:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/9.%20max%20age%20ooutput.JPG)
