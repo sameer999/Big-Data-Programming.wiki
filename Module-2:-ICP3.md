@@ -22,7 +22,7 @@ First 7 records are loaded into dataframe df1 and first 8 records are loaded int
 
 UNION Output is ordered by country name in alphabetic manner.
 
-**Program:**
+**Program: 2, 3**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/2.%20Saving%20data%20to%20file%20and%20UNION%20operation.JPG)
 
@@ -48,13 +48,13 @@ UNION Output is ordered by country name in alphabetic manner.
 
 ### 5.
 
-Aggregation of data using GROUPBY on treatment
+GROUPBY operation on data w.r.t treatment attribute
 
 ### 6.
 
 **Aggregate functions Max() and Avg()**
 
-**Program:**
+**Program: 4, 5, 6**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/6.%20duplicates%2C%20group%20by%20treatment%2C%20max%20age%20and%20avg%20age.JPG)
 
@@ -76,13 +76,13 @@ No duplicate records are present.
 
 **Join operation**
 
-State and Country values are joined for the records whose have same age.
+State and Country values are joined for the records which are of same age.
 
 ### 8.
 
 **Retrieve 13th row**
 
-**Program:**
+**Program: 7, 8**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/11.%20join%20operation%20and%2013th%20row.JPG)
 
