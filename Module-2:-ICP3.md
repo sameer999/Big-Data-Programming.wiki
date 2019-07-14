@@ -2,8 +2,6 @@
 
 ## Class ID: 35
 
-## Part-1
-
 ### 1.
 
 Dataset is loaded into a dataframe df.
