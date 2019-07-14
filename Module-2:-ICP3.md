@@ -16,7 +16,7 @@ Data in dataframe is stored in new file 'output' in csv format.
 
 ### 3.
 
-Union Operation:
+**Union Operation:**
 
 First 7 records are loaded into dataframe df1 and first 8 records are loaded into dataframe df2 and UNION is performed on both df1 and df2.
 
@@ -44,7 +44,60 @@ UNION Output is ordered by country name in alphabetic manner.
 
 ### 4.
 
-Finding the duplicate records
+**Finding the duplicate records**
+
+### 5.
+
+Aggregation of data using GROUPBY on treatment
+
+### 6.
+
+**Aggregate functions Max() and Avg()**
 
 **Program:**
 
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/6.%20duplicates%2C%20group%20by%20treatment%2C%20max%20age%20and%20avg%20age.JPG)
+
+**Duplicate records Output:**
+
+No duplicate records are present.
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/7.%20duplicate%20records%20output.JPG)
+
+**Max age output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/9.%20max%20age%20ooutput.JPG)
+
+**Avg age output**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/10.%20avg%20age%20output.JPG)
+
+### 7. 
+
+**Join operation**
+
+State and Country values are joined for the records whose have same age.
+
+### 8.
+
+**Retrieve 13th row**
+
+**Program:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/11.%20join%20operation%20and%2013th%20row.JPG)
+
+**Join Output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/12.%20join%20output.JPG)
+
+**13th row output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/13.%2013th%20row%20output.JPG)
+
+### Bonus: User defined method- parseLine()
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/14.%20parse%20line.JPG)
+
+**Output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP3/Documentation/15.%20parsing%20output.JPG)
