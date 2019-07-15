@@ -10,7 +10,7 @@ Each word is associated with count 1 and if same word occurs again its count is 
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP4/Documentation/2.%20streaming%20py.JPG)
 
-**Creating log files: **
+**Creating log files:**
 
 After executing streaming.py, logfile.py should be executed.
 
