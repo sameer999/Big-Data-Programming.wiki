@@ -20,6 +20,8 @@ After executing streaming.py, logfile.py should be executed.
 
 ### Output:
 
+**Log files created:**
+
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Module2_ICP4/Documentation/4.%20generated%20logfiles%20output.JPG)
 
 **Word count: **
@@ -58,7 +60,7 @@ Calculates the length of word and display as output.
 
 ## 4. Window operation and Join
 
-Given input is split into window batches.
+Given input stream is split into window batches.
 
 Window length is given as 10 and sliding length is also given.
 
