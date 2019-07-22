@@ -47,7 +47,7 @@ Intersection of same keys is done and final result is obtained.
 
 FIFA dataset is used to implement this.
 
-**a. **
+**a.**
 
 **Dataframe is created by loading dataset with schema containing various struct types.**
 
@@ -119,13 +119,13 @@ DataFrame is created from RDD by specifying the underlying schema.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/4.%20DF%20output.JPG)
 
-**1. Total goals in descending order**
+1. Total goals in descending order
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/5.%20query1.JPG)
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/6.%20query1%20output.JPG)
 
-**2. Years in which host wins **
+2. Years in which host wins
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/7.%20query2.JPG)
 
