@@ -14,7 +14,7 @@
 
 Generates key value pairs.
 
-Person and each friend iterates in the key in sorted manner.
+Person and each friend iterates over the key in sorted manner.
 
 Remaining friends are present in the value.
 
@@ -99,7 +99,7 @@ FIFA dataset is used to implement this.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/10%20queries/12.%20query10.JPG)
 
-11. Total goals by each country
+11. Total goals scored by each country
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/10%20queries/13.%20query11.JPG)
 
@@ -119,25 +119,25 @@ DataFrame is created from RDD by specifying the underlying schema.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/4.%20DF%20output.JPG)
 
-1. Total goals in descending order
+1. Displaying total goals by each nation in descending order
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/5.%20query1.JPG)
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/6.%20query1%20output.JPG)
 
-2. Years in which host wins
+2. Displaying the years in which host wins
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/7.%20query2.JPG)
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/8.%20query2%20output.JPG)
 
-3. Selecting winners from years ending with 8
+3. Selecting winners for the years ending with 8
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/9.%20query3.JPG)
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/10.%20query3%20output.JPG)
 
-4. Displaying the record for a particular year.
+4. Displaying the row for a particular year.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/11.%20query4.JPG)
 
@@ -149,13 +149,13 @@ DataFrame is created from RDD by specifying the underlying schema.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/14.%20query5%20output.JPG)
 
-Comparison of results:
+**Comparison of results:**
 
 Output is same for both RDD and DataFrames.
 
 For RDD, Schema should be suppllied explicitly, where as dataframe implicitly extracts the schema from the data given. 
 
-## 3. Perform word count on twitter streaming data
+## 3. Perform word count on Twitter streaming data
 
 To use Twitter Streaming API, developer account is required which provides the credentials to download real time streaming data.
 
@@ -167,7 +167,7 @@ Stream is created and data is filtered.
 
 Filtered data is divided into words and word count is obtained using Map-reduce algorithm.
 
-![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/2.%20generating%20stream%2C%20extract%20hashtags%2C%20word%20count.JPG)
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/2.%20generating%20stream%2C%20extract%20words%2C%20word%20count.JPG)
 
 **Output:**
 
