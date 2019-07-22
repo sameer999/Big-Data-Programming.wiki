@@ -148,3 +148,27 @@ DataFrame is created from RDD by specifying the underlying schema.
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/13.%20query5.JPG)
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/2%20spark%20dataframes/Queries%20on%20RDD%20and%20DataFrame/14.%20query5%20output.JPG)
+
+Comparison of results:
+
+Output is same for both RDD and DataFrames.
+
+For RDD, Schema should be suppllied explicitly, where as dataframe implicitly extracts the schema from the data given. 
+
+## 3. Perform word count on twitter streaming data
+
+To use Twitter Streaming API, developer account is required which provides the credentials to download real time streaming data.
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/1.%20twitter%20credentials%20as%20argumnts.JPG)
+
+Credentials are passed as arguments.
+
+Stream is created and data is filtered.
+
+Filtered data is divided into words and word count is obtained using Map-reduce algorithm.
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/2.%20generating%20stream%2C%20extract%20hashtags%2C%20word%20count.JPG)
+
+**Output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/3.%20output.JPG)
