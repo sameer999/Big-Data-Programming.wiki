@@ -42,6 +42,8 @@ Intersection of same keys is done and final result is obtained.
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/1%20facebook%20mutual%20friends/5.%20dataset%20output.JPG)
 
+Spark code runs more faster than Hadoop Map-reduce code due to in-memory computation.
+
 
 ## 2. Spark Dataframes
 
@@ -153,7 +155,15 @@ DataFrame is created from RDD by specifying the underlying schema.
 
 Output is same for both RDD and DataFrames.
 
-For RDD, Schema should be suppllied explicitly, where as dataframe implicitly extracts the schema from the data given. 
+For RDD, Schema should be supplied explicitly, where as data frame implicitly extracts the schema from the given data.
+
+For grouping, RDDs are slow and Data frames runs faster.
+
+RDDs works best for low level actions and transformations.
+
+Dataframes are more suited for data with high abstraction.
+
+RDDs can be used for unstructured data, while Dataframes can only be used for structured and semi structured data.
 
 ## 3. Perform word count on Twitter streaming data
 
@@ -225,6 +235,25 @@ GraphX can also be used to perform computations and implement algorithms on mult
 
 Page rank algorithm is implemented on that graph frame.
 
-GraphX efficiency is comparable with the fast graph systems while preserving the Spark core features like fault tolerance and flexibility.
+GraphX efficiency is comparable with the fast graph systems while preserving the Spark core features like fault tolerance, in-memory computation and flexibility.
+
+## References:
+
+1. https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+
+2. https://www.kaggle.com/anneloes/wordgame
+
+3. https://data-flair.training/blogs/apache-spark-rdd-vs-dataframe-vs-dataset/
+
+4. https://www.edureka.co/community/12000/what-the-difference-between-rdd-and-dataframes-apache-spark
+
+5. https://spark.apache.org/docs/latest/graphx-programming-guide.html#pagerank
+
+6. https://www.toptal.com/apache/apache-spark-streaming-twitter
+
+7. https://medium.com/@rukavitsya/introduction-to-spark-graphx-748f5bbcddc5
+
+8. https://www.programcreek.com/scala/org.apache.spark.streaming.twitter.TwitterUtils
+
 
 
