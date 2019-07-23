@@ -172,3 +172,59 @@ Filtered data is divided into words and word count is obtained using Map-reduce 
 **Output:**
 
 ![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/3%20twitter%20streaming%2C%20word%20count/3.%20output.JPG)
+
+## 4. Spark GraphX
+
+Wordgame dataset is used for this.
+
+**Input:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/input%20wordgame%20dataset.JPG)
+
+### a. Pagerank: USed to find influential vertices and edges in a graph.
+
+**Dataset is loaded and vertices and edges are identified.**
+
+**Word1 is taken as vertex.** Both word1 and word2 can also be considered as vertices, but due to time constraint, vertices are confined to word1 only.
+
+**Edge is taken as path from word1 as source and word2 as destination**. We are considering only unidirectional edges.
+
+Similarly bidirectional edges can also be considered as edges where source is word2 and destination becomes word1.
+
+**Graph frame is created based on vertices and edges.**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/1.%20loading%20dataset%20and%20creating%20graph%20frame.JPG)
+
+**Schema and vertices output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/2.%20schema%20and%20vertices%20output.JPG)
+
+**Edges output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/3.%20edges%20and%20count%20output.JPG)
+
+Pagerank is calculated for the graph frame constructed above.
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/4.%20pagerank.JPG)
+
+**Page rank output:**
+
+![](https://github.com/sameer999/Big-Data-Programming/blob/master/Lab-2/Documentation/4%20graph%20page%20rank/5.%20pagerank%20output.JPG)
+
+### b. Importance of using Graphx
+
+GraphX is Spark API to implement parallel and iterative graph processing.
+
+It extends Spark RDD to generate a multi-directed graph containing vertices and edges associated with them.
+
+It has several algorithms like Page rank, connected components, triangle count etc for processing the graphs efficiently.
+
+Graph frame is constructed from vertices and edges. Here due to time factor, uni-directed graph is used. 
+
+GraphX can also be used to perform computations and implement algorithms on multi-directional graphs as well. 
+
+Page rank algorithm is implemented on that graph frame.
+
+GraphX efficiency is comparable with the fast graph systems while preserving the Spark core features like fault tolerance and flexibility.
+
+
